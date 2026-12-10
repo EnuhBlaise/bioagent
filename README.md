@@ -25,7 +25,7 @@ bioagent demo --fully-confounded --out examples/fc
 bioagent --config configs/mock.yaml serve   # dashboard at http://127.0.0.1:3000
 ```
 
-The demo uses a **deterministic mock LLM**, so it tests the machinery (routing, typed state, compute, QC, anomaly
+The demo uses a **deterministic mock LLM**, when needed so it tests the machinery (routing, typed state, compute, QC, anomaly
 handling, memory, provenance) and not the quality of the model's reasoning. Each synthetic dataset comes with
 ground truth, and every run is scored against it (`## Evaluation` in the report).
 
