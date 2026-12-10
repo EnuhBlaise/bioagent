@@ -96,5 +96,3 @@ tools/  workflows/  configs/  tests/
 `report.md` / `report.pdf`, `blackboard.json` (full typed final state), `provenance.jsonl` (hash-chained; check
 with `bioagent verify <run_id>`), `llm_calls.jsonl` (every prompt and response), `jobs/*/` (commands, logs,
 outputs), and `prm_steps.jsonl` (`bioagent prm-export <run_id>`).
-
-See `DESIGN.md` for the decisions behind this, where the build departs from the spec, and the known limits.
